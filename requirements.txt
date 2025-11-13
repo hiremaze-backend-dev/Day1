@@ -1,0 +1,3 @@
+# No external dependencies required for the Day 1 script.
+# If you later create an API with Flask, add:
+# Flask==2.3.2

@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "task": "Learn Python basics",
+    "description": "Finish Day 1 exercises",
+    "done": true
+  },
+  {
+    "id": 3,
+    "task": "Understand HTTP methods",
+    "description": "GET, POST, PUT/PATCH, DELETE",
+    "done": false
+  },
+  {
+    "id": 4,
+    "task": "Learn Python basics",
+    "description": "Finish Day 1 exercises",
+    "done": false
+  },
+  {
+    "id": 5,
+    "task": "Understand HTTP methods",
+    "description": "GET, POST, PUT/PATCH, DELETE",
+    "done": false
+  }
+]

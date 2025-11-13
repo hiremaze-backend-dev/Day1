@@ -1,0 +1,17 @@
+# created by virtualenv automatically
+
+# python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# venv
+venv/
+.venv/
+
+# editors
+.idea/
+.vscode/
+
+# local data
+todos.json
